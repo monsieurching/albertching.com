@@ -6,9 +6,108 @@
 <meta name="description" content="Albert Ching’s journey through finance, city planning, product, growth, and founding Maison Buongiorno.">
 <title>Albert Ching — Work, places & people</title>
 <style>
-:root{color-scheme:light;--paper:#f8f6ed;--ink:#182c27;--muted:#485951;--line:#bdc7b6;--accent:#7f3424;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.06rem/1.6 system-ui,sans-serif}a{color:inherit;text-underline-offset:.23em}a:hover{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}.wrap{width:min(72rem,calc(100% - 3rem));margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1.3rem 0;border-bottom:1px solid var(--line)}.name{font:700 1.35rem var(--serif);text-decoration:none}nav{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;font-size:.9rem}.hero{display:grid;grid-template-columns:1.45fr 1fr;gap:3rem;align-items:center;padding:4.5rem 0 3rem}.eyebrow,.label{font-size:.875rem;font-weight:650;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}h1,h2,h3{font-family:var(--serif);line-height:1.08;font-weight:500;margin:0}h1{font-size:clamp(3.5rem,8vw,7.6rem);letter-spacing:-.055em}h2{font-size:clamp(2.4rem,5vw,4.5rem);letter-spacing:-.04em}h3{font-size:clamp(1.75rem,3.2vw,2.55rem);letter-spacing:-.025em}p{max-width:64ch}.lead{font-size:clamp(1.18rem,2.3vw,1.52rem);max-width:37ch}.portrait{margin:0;align-self:stretch;display:grid;align-content:end;justify-items:center;background:#dce5d3;border-radius:48% 48% .25rem .25rem;overflow:hidden;min-height:18rem}.portrait img{width:100%;height:100%;max-height:26rem;object-fit:contain;object-position:bottom}.portrait figcaption{font-size:.88rem;padding:.5rem 1rem;background:#dce5d3;width:100%;text-align:center}.route{display:flex;flex-wrap:wrap;gap:.55rem 1.2rem;list-style:none;padding:1rem 0;margin:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:.94rem}.route a{display:inline-block;padding:.25rem 0}.route li:last-child{font-weight:700;color:var(--accent)}section{padding:3.7rem 0}article{scroll-margin-top:1.5rem}.chapter{display:grid;grid-template-columns:minmax(8rem,1fr) minmax(0,4fr);gap:.5rem 2rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}.chapter .label{padding-top:.4rem}.chapter p{margin:.55rem 0}.chapter a,.project a{font-size:.94rem}.projects{background:#e4eadb}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;margin-top:2rem}.project{border-top:1px solid var(--line);padding-top:1.25rem}.community{display:grid;grid-template-columns:1fr 1.2fr;gap:2rem}.next{background:var(--ink);color:var(--paper)}.next .eyebrow{color:#d1ddd0}.next a:hover{color:#ffd1b7}.contact{display:flex;flex-wrap:wrap;gap:.8rem 1.5rem}.contact a{display:inline-block;padding:.4rem 0}footer{font-size:.875rem;padding:1.1rem 0}.skip{position:absolute;top:0;left:-100rem}.skip:focus{left:1rem;background:white;padding:.5rem;z-index:1}
-@media(max-width:44rem){.wrap{width:calc(100% - 2rem)}.hero,.community,.cards{grid-template-columns:1fr;gap:1.5rem}.hero{padding-top:2.5rem}.portrait{max-width:24rem}.chapter{grid-template-columns:1fr;gap:.25rem}section{padding:2.7rem 0}}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&display=swap');
+
+:root {
+  color-scheme: light;
+  --paper: #fffefa;
+  --ink: #20211e;
+  --navy: #283041;
+  --muted: #435e4b;
+  --line: #c8c5bb;
+  --accent: #8d6468;
+  --serif: "Libre Caslon Display", Georgia, serif;
+  --sans: "DM Sans", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.06rem/1.62 var(--sans); }
+a { color: inherit; text-underline-offset: .23em; }
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--muted); outline-offset: 5px; }
+.wrap { width: min(73rem, calc(100% - 6rem)); margin-inline: auto; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: .6rem 1.3rem; flex-wrap: wrap; min-height: 3.6rem; border-bottom: 1px solid var(--line); }
+.name { color: var(--navy); font: italic 400 1.65rem/1 var(--serif); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.15rem; font-size: .9rem; }
+nav a { text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+h1, h2, h3 { color: var(--navy); font: 400 1em/1.06 var(--serif); margin: 0; }
+h1 { font-size: clamp(4rem, 8.5vw, 8rem); font-style: italic; letter-spacing: -.045em; }
+h2 { font-size: clamp(2.6rem, 5vw, 4.4rem); letter-spacing: -.035em; }
+h3 { font-size: clamp(1.9rem, 3.3vw, 2.85rem); letter-spacing: -.02em; }
+p { max-width: 64ch; }
+.intro-title { text-align: center; padding: clamp(1.8rem, 4vw, 3.6rem) 0 1.35rem; }
+.intro-title .eyebrow { margin: .6rem auto 0; }
+.eyebrow, .label { color: var(--muted); font-size: .86rem; font-weight: 700; letter-spacing: .105em; text-transform: uppercase; }
+.hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 2.65rem; align-items: center; padding: 1.4rem 0 1.7rem; }
+.hero-copy { padding: .3rem 0 .3rem clamp(0rem, 3vw, 2.5rem); }
+.lead { margin: 0; color: var(--navy); max-width: 28ch; font: 400 clamp(1.9rem, 3.55vw, 3.2rem)/1.07 var(--serif); }
+.hero-copy > a { color: var(--muted); font-size: .91rem; font-weight: 700; }
+.portrait { margin: 0; background: #f5efe7; }
+.portrait img { display: block; width: 100%; height: clamp(13rem, 24vw, 21rem); object-fit: contain; object-position: bottom; padding-top: .6rem; }
+.portrait figcaption { padding: .4rem .7rem; text-align: center; color: var(--muted); font-size: .88rem; }
+.route { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem 0; list-style: none; padding: .7rem 0; margin: 0; border-block: 1px solid var(--ink); font-size: .87rem; }
+.route a { display: inline-block; padding: .13rem .8rem; text-decoration: none; }
+.route li + li { border-inline-start: 1px solid var(--line); }
+.route a:hover { text-decoration: underline; }
+.route li:last-child { font-weight: 700; color: var(--accent); }
+section { padding: 3.45rem 0; }
+article { scroll-margin-top: 1.5rem; }
+.chapter { display: grid; grid-template-columns: minmax(8rem, 1fr) minmax(0, 4fr); gap: .5rem 2rem; border-bottom: 1px solid var(--line); }
+.chapter p { margin: .55rem 0; }
+.chapter a, .project a { font-size: .95rem; }
+.projects { background: #f3f4ed; }
+.cards { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.8rem; margin-top: 1.9rem; }
+.project { border-top: 1px solid var(--line); padding-top: 1.1rem; }
+.community { display: grid; grid-template-columns: 1fr 1.2fr; gap: 1.8rem; }
+.next { background: #f7efee; color: var(--ink); }
+.contact { display: flex; flex-wrap: wrap; gap: .75rem 1.35rem; }
+.contact a { display: inline-block; padding: .25rem 0; color: var(--muted); }
+footer { font-size: .9rem; padding: 1.1rem 0; }
+.skip { position: absolute; top: 0; left: -100rem; }
+.skip:focus { left: 1rem; background: white; padding: .5rem; z-index: 1; }
+@media (max-width: 44rem) {
+  .wrap { width: calc(100% - 2rem); }
+  .top { padding: .75rem 0; }
+  .hero, .community, .cards { grid-template-columns: 1fr; gap: 1.25rem; }
+  .hero-copy { padding: 0; }
+  section { padding: 2.5rem 0; }
+}
+
+/* The portrait and chapter tabs borrow from a printed journal. */
+.hero { padding-bottom: clamp(1.7rem, 4vw, 2.8rem); }
+.portrait {
+  width: min(100%, 25rem);
+  justify-self: center;
+  padding: .55rem;
+  background: #fffdf7;
+  border: 1px solid #ded7c9;
+  box-shadow: .2rem .45rem 0 #ede4d7;
+  transform: rotate(2deg);
+}
+.portrait img { background: #efe4d4; }
+.portrait figcaption {
+  padding: .65rem .35rem .2rem;
+  font: italic 400 1.25rem/1.25 var(--serif);
+  color: var(--navy);
+}
+.route { gap: .4rem; padding-block: .8rem; }
+.route li + li { border: 0; }
+.route a { border-radius: .3rem; background: #edf0e5; }
+.route li:nth-child(3n + 2) a { background: #f5e9e8; }
+.route li:nth-child(3n) a { background: #eeebf6; }
+.route li:last-child a { background: #f4e1ac; color: var(--navy); }
+.chapter .impact {
+  margin: .6rem 0;
+  padding-left: .7rem;
+  border-left: 2px solid #c4aa84;
+  color: var(--navy);
+}
+.chapter .impact strong { font-weight: 700; }
+.chapter .impact + .impact { margin-top: .7rem; }
+@media (max-width: 44rem) {
+  .portrait { width: min(95%, 24rem); }
+  .route a { padding: .3rem .68rem; }
+}
 
 /* Organization marks follow the career index without competing with the story. */
 .chapter {
@@ -25,7 +124,7 @@
 .chapter .label {
   margin: 0 0 .55rem;
   padding: 0;
-  font-size: .68rem;
+  font-size: .81rem;
   letter-spacing: .11em;
 }
 .career-mark {
@@ -45,7 +144,7 @@
   width: fit-content;
   max-width: 100%;
   border-left: 2px solid #b2bca8;
-  background: #eeeee3;
+  background: #f3f4ed;
   font-size: .85rem;
 }
 .recognition h4 {
@@ -68,7 +167,7 @@
 .next .mentoring {
   margin-top: clamp(1.8rem, 5vw, 3rem);
   padding: clamp(1.6rem, 4vw, 2.5rem) 0 0;
-  border-top: 1px solid #829284;
+  border-top: 1px solid var(--line);
 }
 .mentoring h3 { margin-bottom: .65rem; }
 .mentoring-contact { display: inline-block; font-weight: 650; }
@@ -82,7 +181,7 @@
   margin: 1rem 0 0;
   padding: .65rem;
   border: 1px solid #c8c8b9;
-  background: #f3f0e6;
+  background: #fcf9f2;
   text-decoration: none;
 }
 .work-sample img {
@@ -105,7 +204,7 @@
   font-size: .79rem;
   line-height: 1.45;
 }
-.work-sample:hover { background: #eeebdf; }
+.work-sample:hover { background: #f5efe7; }
 .work-sample-book img { background: #efe0e2; }
 @media (max-width: 44rem) {
   .work-sample { grid-template-columns: minmax(0, 7.5rem) minmax(0, 1fr); gap: .7rem; }
@@ -120,23 +219,29 @@
 <header class="wrap top"><a class="name" href="#top">Albert Ching</a><nav aria-label="Main navigation"><a href="#journey">Journey</a><a href="#projects">Projects</a><a href="#community">Community</a><a href="#next">Get in touch</a></nav></header>
 <main id="main">
 <div class="wrap">
+  <div class="intro-title">
+    <h1>Albert Ching</h1>
+    <p class="eyebrow">San Francisco</p>
+  </div>
   <div class="hero">
-    <div><p class="eyebrow">San Francisco</p><h1>Albert Ching</h1><p class="lead">I build things that help people feel more connected to places, products, and one another.</p><p>That’s taken me from mapping buses in Dhaka to helping people build their first apps to making perfume in San Francisco. I like the work that takes an idea all the way to the people who will use it.</p><a href="#journey">Explore the journey</a></div>
-    <figure class="portrait"><img src="https://maisonbuongiorno.com/nuovo/img/people/albert-bottle-cutout-v1.webp" alt="Albert holding a bottle of Maison Buongiorno perfume" decoding="async"><figcaption>Albert at Maison Buongiorno</figcaption></figure>
+    <div class="hero-copy"><p class="lead">I build things that help people feel more connected to places, products, and one another.</p><p>That’s taken me from mapping buses in Dhaka to helping people build their first apps to making perfume in San Francisco. I like the work that takes an idea all the way to the people who will use it.</p><a href="#journey">Follow the detours</a></div>
+    <figure class="portrait"><img src="artifacts/albert-bottle-cutout-v1.webp" width="941" height="1672" fetchpriority="high" alt="Albert holding a bottle of Maison Buongiorno perfume" decoding="async"><figcaption>These days, my work smells a lot better.</figcaption></figure>
   </div>
   <ol class="route" aria-label="Career chapters">
     <li><a href="#consulting">Consultant</a></li><li><a href="#finance">Finance</a></li><li><a href="#planning">City planner</a></li><li><a href="#product">Product</a></li><li><a href="#growth">Growth</a></li><li><a href="#founder">Founder</a></li><li><a href="#next" aria-label="What’s next">?</a></li>
   </ol>
   <section id="journey" aria-labelledby="journey-title">
-    <h2 id="journey-title">The journey</h2>
-    <p>Six chapters, each with a different way of getting an idea into the world.</p>
+    <h2 id="journey-title">The scenic route</h2>
+    <p>I started out making forecasts. Now I make perfume. Here’s what happened in between.</p>
     <article class="chapter" id="consulting">
       <div class="career-brand">
         <div class="label">Consultant</div>
         <div class="career-mark"><img src="logos/ey-parthenon.png" alt="" width="26" height="26" loading="lazy"><span>Parthenon</span></div>
       </div>
       <div class="chapter-copy">
-        <h3>Learn to frame the question.</h3><p>I started in consulting at Parthenon, where I learned to break down an unfamiliar business problem and explain what mattered.</p><a href="https://www.linkedin.com/in/mrching/">Career history on LinkedIn</a>
+        <h3>It started with a spreadsheet.</h3><p>I started in consulting at Parthenon, where I learned to break down an unfamiliar business problem and explain what mattered.</p>
+        <p class="impact"><strong>Forecasts for business decisions.</strong> I worked with Parthenon’s chief economist on macroeconomic forecasts for corporate and investment clients.</p>
+        <a href="https://www.linkedin.com/in/mrching/">Career history on LinkedIn</a>
       </div>
     </article>
     <article class="chapter" id="finance">
@@ -145,9 +250,11 @@
         <div class="career-mark"><img src="logos/google.png" alt="" width="26" height="26" loading="lazy"><span>Google Maps</span></div>
       </div>
       <div class="chapter-copy">
-        <h3>Put numbers behind a new idea.</h3>
+        <h3>How much does a map cost?</h3>
         <p class="role-progression">Senior Financial Analyst → Finance Manager</p>
-        <p>I helped establish Google’s finance function in Asia Pacific and worked on early Google Maps decisions, including how to acquire road data and imagery.</p><a href="https://www.google.com/maps">Explore Google Maps</a>
+        <p>I helped establish Google’s finance function in Asia Pacific and worked on early Google Maps decisions, including how to acquire road data and imagery.</p>
+        <p class="impact"><strong>$500M operating budget.</strong> I managed it for Google’s Asia-Pacific operations during the global financial crisis.</p>
+        <a href="https://www.google.com/maps">Explore Google Maps</a>
         <div class="recognition">
           <h4>Recognition</h4>
           <ul>
@@ -162,7 +269,9 @@
         <div class="career-mark"><img src="logos/urban-launchpad.png" alt="" width="26" height="26" loading="lazy"><span>Urban Launchpad</span></div>
       </div>
       <div class="chapter-copy">
-        <h3>Start with the people who ride the bus.</h3><p>At MIT, I studied how people get around cities. In Dhaka, I worked with Urban Launchpad and local collaborators to map bus routes so riders could make sense of the network.</p><a href="https://atlasofpopulartransport.mit.edu/dhaka">Read the story behind the map</a>
+        <h3>First, ride the bus.</h3><p>At MIT, I studied how people get around cities. In Dhaka, I worked with Urban Launchpad and local collaborators to map bus routes so riders could make sense of the network.</p>
+        <p class="impact"><strong>5,000 paper maps.</strong> We distributed Dhaka’s first bus map with a local transit operator.</p>
+        <a href="https://atlasofpopulartransport.mit.edu/dhaka">Read the story behind the map</a>
         <a class="work-sample" href="https://kewkradong.com/wp-content/uploads/2020/04/Trino10.pdf">
           <img src="artifacts/dhaka-bus-map.webp" alt="" loading="lazy" decoding="async">
           <span>
@@ -187,9 +296,11 @@
         <div class="career-mark"><img src="logos/thunkable.png" alt="" width="26" height="26" loading="lazy"><span>Thunkable</span></div>
       </div>
       <div class="chapter-copy">
-        <h3>Help more people make things.</h3>
+        <h3>What would you make with an app builder?</h3>
         <p class="role-progression">First product hire → Head of Operations → COO</p>
-        <p>At Thunkable, I helped people build mobile apps without writing code. I built apps of my own that the community remixed 120,000 times. The best part was seeing what first-time developers made once they had the tools.</p><a href="https://www.linkedin.com/pulse/16-best-thunkable-apps-2016-albert-ching">See what our community built</a> · <a href="https://thunkable.com/">Visit Thunkable</a>
+        <p>At Thunkable, I helped people build mobile apps without writing code. I built apps of my own that the community remixed 120,000 times. The best part was seeing what first-time developers made once they had the tools.</p>
+        <p class="impact"><strong>1M+ creators.</strong> I helped grow Thunkable from a few thousand users and launched its first paid offering.</p>
+        <a href="https://www.linkedin.com/pulse/16-best-thunkable-apps-2016-albert-ching">See what our community built</a> · <a href="https://thunkable.com/">Visit Thunkable</a>
         <a class="work-sample" href="https://community.thunkable.com/t/beginner-sample-app-feelings-a-swipe-able-audio-book/20114">
           <img src="artifacts/thunkable-feelings.webp" alt="" loading="lazy" decoding="async">
           <span>
@@ -206,9 +317,12 @@
         <div class="career-mark"><img src="logos/station-a.png" alt="" width="26" height="26" loading="lazy"><span>Station A</span></div>
       </div>
       <div class="chapter-copy">
-        <h3>Make it easier to take the next step.</h3>
+        <h3>Help people make the switch.</h3>
         <p class="role-progression"><strong>Station A</strong> · First product hire → Product Lead → Director of Strategy and Operations</p>
-        <p>At Google Shopping, that meant helping advertisers move to a new platform. At Station A, it meant building a marketplace that made it easier for businesses to evaluate and buy clean energy.</p><a href="https://stationa.com/">Explore Station A</a>
+        <p>At Google Shopping, that meant helping advertisers move to a new platform. At Station A, it meant building a marketplace that made it easier for businesses to evaluate and buy clean energy.</p>
+        <p class="impact"><strong>Google Shopping · 60,000+ advertisers.</strong> I led a global team that moved 99% of $3B in revenue to Shopping campaigns ahead of schedule.</p>
+        <p class="impact"><strong>Station A · $300M in projects listed in 2025.</strong> As the first product hire, I led the shift from data software to a clean-energy marketplace.</p>
+        <a href="https://stationa.com/">Explore Station A</a>
         <div class="recognition">
           <h4>Recognition</h4>
           <ul>
@@ -224,7 +338,9 @@
         <div class="career-mark"><img src="logos/maison-buongiorno.png" alt="" width="26" height="26" loading="lazy"><span>Maison Buongiorno</span></div>
       </div>
       <div class="chapter-copy">
-        <h3>Build a business one conversation at a time.</h3><p>I co-founded New Market Goods to make the story behind clothing made in Bangladesh more visible. Today at Maison Buongiorno I make the perfumes, tell their stories, and meet customers at pop-ups. I get to see what makes someone curious enough to stop, try a scent, and make it their own.</p><a href="https://www.faire.com/brand/b_e4c41203">See New Market Goods</a> · <a href="https://maisonbuongiorno.com/">Visit the parfumerie</a>
+        <h3>Meet me at the perfume table.</h3><p>I co-founded New Market Goods to make the story behind clothing made in Bangladesh more visible. Today at Maison Buongiorno I make the perfumes, tell their stories, and meet customers at pop-ups. I get to see what makes someone curious enough to stop, try a scent, and make it their own.</p>
+        <p class="impact"><strong>$100K+ in annual revenue.</strong> We grew New Market Goods into a six-figure business selling clothing made in Bangladesh.</p>
+        <a href="https://www.faire.com/brand/b_e4c41203">See New Market Goods</a> · <a href="https://maisonbuongiorno.com/">Visit the parfumerie</a>
         <a class="work-sample work-sample-book" href="https://maisonbuongiorno.com/how-to-make-great-love">
           <img src="artifacts/how-to-make-great-love.webp" alt="" loading="lazy" decoding="async">
           <span>
